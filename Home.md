@@ -6,7 +6,7 @@
 
 | 기능| 뷰| URL  | Method | 담당자 |
 | ----- | ---- | ---- | ---- |-----|
-| [마라 스탬프 찍기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%F0%9F%8D%9C-%EB%A7%88%EB%9D%BC-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%B0%8D%EA%B8%B0-%F0%9F%8D%9C/_edit) | 홈 뷰 | /mala | POST | 🐹 류세화 |
+| [마라 스탬프 찍기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%F0%9F%8D%9C-%EB%A7%88%EB%9D%BC-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%B0%8D%EA%B8%B0-%F0%9F%8D%9C) | 홈 뷰 | /mala | POST | 🐹 류세화 |
 | [마라 스탬프 조회하기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%F0%9F%8D%9C-%EB%A7%88%EB%9D%BC-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-%F0%9F%8D%9C)| 홈 뷰 | /mala | GET | 🐹 류세화 |
 | [국밥 스탬프 찍기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%EA%B5%AD%EB%B0%A5-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%B0%8D%EA%B8%B0)| 홈 뷰 | /rice | POST| 🐹 류세화 |
 | [국밥 스탬프 조회하기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%EA%B5%AD%EB%B0%A5-%EC%8A%A4%ED%83%AC%ED%94%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)| 홈 뷰 | /rice | GET| 🐹 류세화 |
