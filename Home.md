@@ -1,6 +1,6 @@
 ## 🥘 Welcome to the 국밥마라 Server wiki! 🥘
 
-### BaseURL: 
+### BaseURL: http://52.79.150.197:3000
 
 ### 스탬프 와 뱃지
 
