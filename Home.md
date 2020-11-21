@@ -9,3 +9,4 @@ Welcome to the Server wiki!
 | 마라 스탬프 조회하기| 홈 뷰 | /maraStamp | GET | 김류|
 | 국밥 스탬프 부여하기| 홈 뷰 | /riceStamp | PUT| 김류|
 | 국밥 스탬프 조회하기| 홈 뷰 | /riceStamp | GET|김류|
+| 뱃지 가져오기 | 프로필 뷰 |  /badge | GET|김류 |  
