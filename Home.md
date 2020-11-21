@@ -1,4 +1,4 @@
-🥘Welcome to the food_Poisoning Server wiki!
+🥘 Welcome to the 국밥마라 Server wiki! 🥘
 
 ### BaseURL: 
 
