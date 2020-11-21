@@ -1,5 +1,6 @@
 Welcome to the Server wiki!
 
+### BaseURL: 
 
 ### 스탬프 와 뱃지
 
