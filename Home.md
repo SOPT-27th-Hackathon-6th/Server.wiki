@@ -1,4 +1,4 @@
-Welcome to the Server wiki!
+🥘Welcome to the food_Poisoning Server wiki!
 
 ### BaseURL: 
 
