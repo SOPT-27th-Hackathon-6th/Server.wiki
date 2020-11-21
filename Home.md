@@ -10,4 +10,4 @@
 | 마라 스탬프 조회하기| 홈 뷰 | /malaStamp | GET |  |
 | 국밥 스탬프 찍기| 홈 뷰 | /riceStamp | POST|  |
 | 국밥 스탬프 조회하기| 홈 뷰 | /riceStamp | GET| |
-| [레벨과 내용 가져오기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%EB%A0%88%EB%B2%A8%EA%B3%BC-%EB%82%B4%EC%9A%A9-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0) | 프로필 뷰 |  /level/:foodType/:levelNum | GET| |  
+| [레벨과 내용 가져오기](https://github.com/SOPT-27th-Hackathon-6th/Server/wiki/%EB%A0%88%EB%B2%A8%EA%B3%BC-%EB%82%B4%EC%9A%A9-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0) | 프로필 뷰 |  /level/:foodType | GET| |  
